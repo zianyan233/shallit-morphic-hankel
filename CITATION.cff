@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these proof notes, Lean 4 formalizations, or verification scripts, please cite this work."
+title: "Binary Continued Fraction, 2-Mahler Structure, and Lean 4 Verification for Shallit's Morphic Hankel Determinants"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+repository-code: "https://github.com/zianyan233/shallit-morphic-hankel"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-12"
